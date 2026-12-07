@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: npm ci
-      - uses: supercov/jest-coverage@v1
+      - uses: supercorp-ai/supercov-jest-coverage@v1
 ```
 
 ![The comment on a pull request](comment.webp)
